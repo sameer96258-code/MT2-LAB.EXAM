@@ -1,1 +1,0 @@
-# MT2-LAB.EXAM
